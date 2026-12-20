@@ -184,8 +184,8 @@ settings:
 catalogs:
   default:
     wrangler:
-      specifier: 4.174.0
-      version: 4.174.0
+      specifier: 4.175.0
+      version: 4.175.0
 
 importers:
 
@@ -239,7 +239,7 @@ importers:
         version: 7.0.2
       wrangler:
         specifier: 'catalog:'
-        version: 4.174.0(@types/node@25.5.0)
+        version: 4.175.0(@types/node@25.5.0)
 
   apps/docs-asyncevents:
     dependencies:
@@ -285,7 +285,7 @@ importers:
         version: 7.0.2
       wrangler:
         specifier: 'catalog:'
-        version: 4.174.0(@types/node@25.5.0)
+        version: 4.175.0(@types/node@25.5.0)
 
   apps/docs-authorization:
     dependencies:
@@ -331,7 +331,7 @@ importers:
         version: 7.0.2
       wrangler:
         specifier: 'catalog:'
-        version: 4.174.0(@types/node@25.5.0)
+        version: 4.175.0(@types/node@25.5.0)
 
   apps/docs-cache:
     dependencies:
@@ -377,7 +377,7 @@ importers:
         version: 7.0.2
       wrangler:
         specifier: 'catalog:'
-        version: 4.174.0(@types/node@25.5.0)
+        version: 4.175.0(@types/node@25.5.0)
 
   apps/docs-collections:
     dependencies:
@@ -423,7 +423,7 @@ importers:
         version: 7.0.2
       wrangler:
         specifier: 'catalog:'
-        version: 4.174.0(@types/node@25.5.0)
+        version: 4.175.0(@types/node@25.5.0)
 
   apps/docs-eventsourcing:
     dependencies:
@@ -469,7 +469,7 @@ importers:
         version: 7.0.2
       wrangler:
         specifier: 'catalog:'
-        version: 4.174.0(@types/node@25.5.0)
+        version: 4.175.0(@types/node@25.5.0)
 
   apps/docs-flux:
     dependencies:
@@ -515,7 +515,7 @@ importers:
         version: 7.0.2
       wrangler:
         specifier: 'catalog:'
-        version: 4.174.0(@types/node@25.5.0)
+        version: 4.175.0(@types/node@25.5.0)
 
   apps/docs-inject:
     dependencies:
@@ -561,7 +561,7 @@ importers:
         version: 7.0.2
       wrangler:
         specifier: 'catalog:'
-        version: 4.174.0(@types/node@25.5.0)
+        version: 4.175.0(@types/node@25.5.0)
 
   apps/docs-mapping:
     dependencies:
@@ -607,7 +607,7 @@ importers:
         version: 7.0.2
       wrangler:
         specifier: 'catalog:'
-        version: 4.174.0(@types/node@25.5.0)
+        version: 4.175.0(@types/node@25.5.0)
 
   apps/docs-mediator:
     dependencies:
@@ -653,7 +653,7 @@ importers:
         version: 7.0.2
       wrangler:
         specifier: 'catalog:'
-        version: 4.174.0(@types/node@25.5.0)
+        version: 4.175.0(@types/node@25.5.0)
 
   apps/docs-notify:
     dependencies:
@@ -699,7 +699,7 @@ importers:
         version: 7.0.2
       wrangler:
         specifier: 'catalog:'
-        version: 4.174.0(@types/node@25.5.0)
+        version: 4.175.0(@types/node@25.5.0)
 
   apps/docs-orm:
     dependencies:
@@ -745,7 +745,7 @@ importers:
         version: 7.0.2
       wrangler:
         specifier: 'catalog:'
-        version: 4.174.0(@types/node@25.5.0)
+        version: 4.175.0(@types/node@25.5.0)
 
   apps/docs-outbox:
     dependencies:
@@ -791,7 +791,7 @@ importers:
         version: 7.0.2
       wrangler:
         specifier: 'catalog:'
-        version: 4.174.0(@types/node@25.5.0)
+        version: 4.175.0(@types/node@25.5.0)
 
   apps/docs-pipeline:
     dependencies:
@@ -837,7 +837,7 @@ importers:
         version: 7.0.2
       wrangler:
         specifier: 'catalog:'
-        version: 4.174.0(@types/node@25.5.0)
+        version: 4.175.0(@types/node@25.5.0)
 
   apps/docs-resilience:
     dependencies:
@@ -883,7 +883,7 @@ importers:
         version: 7.0.2
       wrangler:
         specifier: 'catalog:'
-        version: 4.174.0(@types/node@25.5.0)
+        version: 4.175.0(@types/node@25.5.0)
 
   apps/docs-rest:
     dependencies:
@@ -929,7 +929,7 @@ importers:
         version: 7.0.2
       wrangler:
         specifier: 'catalog:'
-        version: 4.174.0(@types/node@25.5.0)
+        version: 4.175.0(@types/node@25.5.0)
 
   apps/docs-results:
     dependencies:
@@ -975,7 +975,7 @@ importers:
         version: 7.0.2
       wrangler:
         specifier: 'catalog:'
-        version: 4.174.0(@types/node@25.5.0)
+        version: 4.175.0(@types/node@25.5.0)
 
   apps/docs-saga:
     dependencies:
@@ -1021,7 +1021,7 @@ importers:
         version: 7.0.2
       wrangler:
         specifier: 'catalog:'
-        version: 4.174.0(@types/node@25.5.0)
+        version: 4.175.0(@types/node@25.5.0)
 
   apps/docs-scheduling:
     dependencies:
@@ -1067,7 +1067,7 @@ importers:
         version: 7.0.2
       wrangler:
         specifier: 'catalog:'
-        version: 4.174.0(@types/node@25.5.0)
+        version: 4.175.0(@types/node@25.5.0)
 
   apps/docs-serialisation:
     dependencies:
@@ -1113,7 +1113,7 @@ importers:
         version: 7.0.2
       wrangler:
         specifier: 'catalog:'
-        version: 4.174.0(@types/node@25.5.0)
+        version: 4.175.0(@types/node@25.5.0)
 
   apps/docs-specification:
     dependencies:
@@ -1159,7 +1159,7 @@ importers:
         version: 7.0.2
       wrangler:
         specifier: 'catalog:'
-        version: 4.174.0(@types/node@25.5.0)
+        version: 4.175.0(@types/node@25.5.0)
 
   apps/docs-statemachine:
     dependencies:
@@ -1205,7 +1205,7 @@ importers:
         version: 7.0.2
       wrangler:
         specifier: 'catalog:'
-        version: 4.174.0(@types/node@25.5.0)
+        version: 4.175.0(@types/node@25.5.0)
 
   apps/docs-telemetry:
     dependencies:
@@ -1251,7 +1251,7 @@ importers:
         version: 7.0.2
       wrangler:
         specifier: 'catalog:'
-        version: 4.174.0(@types/node@25.5.0)
+        version: 4.175.0(@types/node@25.5.0)
 
   apps/docs-templates:
     dependencies:
@@ -1297,7 +1297,7 @@ importers:
         version: 7.0.2
       wrangler:
         specifier: 'catalog:'
-        version: 4.174.0(@types/node@25.5.0)
+        version: 4.175.0(@types/node@25.5.0)
 
   apps/docs-validation:
     dependencies:
@@ -1343,7 +1343,7 @@ importers:
         version: 7.0.2
       wrangler:
         specifier: 'catalog:'
-        version: 4.174.0(@types/node@25.5.0)
+        version: 4.175.0(@types/node@25.5.0)
 
   apps/docs-valueobjects:
     dependencies:
@@ -1389,7 +1389,7 @@ importers:
         version: 7.0.2
       wrangler:
         specifier: 'catalog:'
-        version: 4.174.0(@types/node@25.5.0)
+        version: 4.175.0(@types/node@25.5.0)
 
   apps/web:
     dependencies:
@@ -1402,7 +1402,7 @@ importers:
     devDependencies:
       wrangler:
         specifier: 'catalog:'
-        version: 4.174.0(@types/node@25.5.0)
+        version: 4.175.0(@types/node@25.5.0)
 
   packages/theme:
     dependencies:
@@ -2274,8 +2274,8 @@ packages:
   '@cloudflare/workers-types@5.20261210.1':
     resolution: {integrity: sha512-Vd0mQBI15mjxeXNt8Md6pALkdVQmVoMzN96TEFQscaku8O//kbYFBQI9KDLMPFNZs2sEFutGhwWgYiS0sfgsGg==}
 
-  '@cloudflare/workers-utils@0.65.0':
-    resolution: {integrity: sha512-40zHUW3M2Ep/4o8RABeXnYro+q7AH0O4pEPWTm/CjZmykcgILg88m9/WqbavKsypAeE72OB57is5htlYw7ku9w==}
+  '@cloudflare/workers-utils@0.66.0':
+    resolution: {integrity: sha512-2klezv/NMCoPS1wwHNhBFigKkp/ChoYrUIYZZrcZl4nvfTYIBmlkzTWuCeKYjgpdhJ9+Rc9S93Zk1ikqN2BRwg==}
     engines: {node: '>=22.19.0'}
     peerDependencies:
       vitest: ^4.1.0 || ^5.0.0
@@ -6562,8 +6562,8 @@ packages:
     peerDependencies:
       webpack: ^5.0.0
 
-  miniflare@5.20261210.0:
-    resolution: {integrity: sha512-qATBxbLkP/KME6jti28OziYu9PAIbVhbFVmrY4SAbWfl1dkgWC2xKlekh5LzflY5QxROwqq/rsf6FMbrEtyB+w==}
+  miniflare@5.20261210.1:
+    resolution: {integrity: sha512-99I5jhJJ+bUEbyVu/oZDpn3nPygYVetOg7HzWEqIKDQn2lC5wvJ7oAxSMl0IoZ1Yk4ELrCa2PXDtsAm/GGR8NQ==}
     engines: {node: '>=22.19.0'}
     peerDependencies:
       kerberos: ^2.0.0
@@ -8407,8 +8407,8 @@ packages:
     engines: {node: '>=16'}
     hasBin: true
 
-  wrangler@4.174.0:
-    resolution: {integrity: sha512-LDSclEvIBjB95L6TlqHBVNeeMdage0hbI8ojgqPLLaDgKBWS+QrjFup/32FzbMsgM2Dx4t854ra5ldEXQpOdVg==}
+  wrangler@4.175.0:
+    resolution: {integrity: sha512-tUPQf16fLCQk/JtsgVz5PksgL3+5xTbHek/pxw/PgJ4zxWA2KCUdKDiEZKlwvOIP6FYgBx9Y/EtmzJSnjIkFkQ==}
     engines: {node: '>=22.19.0'}
     hasBin: true
 
@@ -9554,7 +9554,7 @@ snapshots:
 
   '@cloudflare/workers-types@5.20261210.1': {}
 
-  '@cloudflare/workers-utils@0.65.0':
+  '@cloudflare/workers-utils@0.66.0':
     dependencies:
       '@cspotcode/source-map-support': 0.8.1
       chalk: 5.3.0
@@ -14917,7 +14917,7 @@ snapshots:
       tapable: 2.3.0
       webpack: 5.105.4(esbuild@0.28.2)
 
-  miniflare@5.20261210.0(@types/node@25.5.0):
+  miniflare@5.20261210.1(@types/node@25.5.0):
     dependencies:
       '@cloudflare/workers-types': 5.20261210.1
       '@cspotcode/source-map-support': 0.8.1
@@ -17117,18 +17117,18 @@ snapshots:
       '@cloudflare/workerd-linux-arm64': 1.20261210.1
       '@cloudflare/workerd-windows-64': 1.20261210.1
 
-  wrangler@4.174.0(@types/node@25.5.0):
+  wrangler@4.175.0(@types/node@25.5.0):
     dependencies:
       '@cloudflare/kv-asset-handler': 0.5.1
       '@cloudflare/unenv-preset': 2.16.2(unenv@2.0.0-rc.24)(workerd@1.20261210.1)
       '@cloudflare/workers-types': 5.20261210.1
-      '@cloudflare/workers-utils': 0.65.0
+      '@cloudflare/workers-utils': 0.66.0
       '@cspotcode/source-map-support': 0.8.1
       '@types/yargs': 17.0.24
       cloudflare: 5.2.0
       devtools-protocol: 0.0.1182435
       esbuild: 0.28.2
-      miniflare: 5.20261210.0(@types/node@25.5.0)
+      miniflare: 5.20261210.1(@types/node@25.5.0)
       path-to-regexp: 6.3.0
       undici: 8.13.1
       unenv: 2.0.0-rc.24
